@@ -3,6 +3,8 @@ import Header from "./components/Header.vue";
 import Hero from "./components/HeroSection.vue";
 import ServicesSection from "./components/ServicesSection.vue";
 import ServiceCard from "./components/ServiceCard.vue";
+import Destination from "./components/Destination.vue";
+import Booking from "./components/Booking.vue";
 </script>
 
 <template>
@@ -10,8 +12,10 @@ import ServiceCard from "./components/ServiceCard.vue";
   <main>
     <Hero />
     <ServicesSection />
-    <ServiceCard />
+    <Destination />
   </main>
+  <ServiceCard />
+  <Booking />
 </template>
 
 <style scoped></style>

@@ -42,6 +42,7 @@ military customers"
 <style scoped>
 .services {
   margin-bottom: 7.75rem;
+  padding: 0 10.625rem;
   text-align: center;
 }
 

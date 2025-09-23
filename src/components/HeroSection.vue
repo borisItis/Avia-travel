@@ -12,8 +12,10 @@
       </p>
 
       <div class="hero__buttons">
-        <button class="btn btn--primary">Find out more</button>
-        <button class="btn btn--secondary">▶ Play Demo</button>
+        <button class="button button--primary">Find out more</button>
+        <button class="button button--secondary">
+          <span class="play">▶</span>Play Demo
+        </button>
       </div>
     </div>
     <div class="hero__image">
@@ -67,26 +69,48 @@
   gap: 2.75rem;
 }
 
-.btn {
-  padding: 1.125rem 1.563rem;
+.button {
+  padding: 0.938rem 1.563rem;
   font-size: 1.125rem;
-  border-radius: 8px;
+  border-radius: 0.5rem;
   cursor: pointer;
   border: none;
   font-weight: 500;
 }
 
-.btn--primary {
+.button--primary {
   background-color: #f1a501;
   color: white;
 }
 
-.btn--secondary {
+.button--primary:hover {
+  background-color: #ffae00;
+}
+
+.button--secondary {
+  position: relative;
   background: none;
   border: none;
   font-size: 1.063rem;
   font-weight: 400;
   color: #686d77;
+}
+
+.play {
+  display: inline-flex;
+  color: #fff;
+  margin: 1rem;
+  background: #df6951;
+  border: 0.938rem solid #df6951;
+  border-radius: 50%;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.play:hover {
+  transform: scale(1.04);
+  background-color: #e48977;
 }
 
 .hero__image img {
